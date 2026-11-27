@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "xray_ultimate",
+  "version": "${version}",
+  "name": "X-Ray Ultimate",
+  "description": "Automatically loads X-Ray Ultimate resource pack for Minecraft 1.21.4",
+  "authors": ["XRayMod"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.xraymod.XRayMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
